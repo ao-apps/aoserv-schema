@@ -1,6 +1,6 @@
 /*
  * aoserv-schema - Database schema for the AOServ Platform.
- * Copyright (C) 2018, 2020, 2021  AO Industries, Inc.
+ * Copyright (C) 2018, 2020, 2021, 2026  AO Industries, Inc.
  *     support@aoindustries.com
  *     7262 Bull Pen Cir
  *     Mobile, AL 36695
@@ -23,11 +23,11 @@
 
 /**********************************************************************
  *
- * Checks if a <code>account.Account</code> is the same as, or the parent of
+ * Checks if an <code>account.Account</code> is the same as, or an ancestor of,
  * another <code>account.Account</code>.
  *
- * $1  the accounting code of the account.Account
- * $2  the accounting code of the account.Account or parent
+ * $1  the accounting code of the account.Account or ancestor
+ * $2  the accounting code of the account.Account or descendent
  *
  *********************************************************************/
 create or replace function account.is_account_or_parent (text,text)
